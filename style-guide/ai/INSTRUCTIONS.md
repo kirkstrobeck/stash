@@ -21,7 +21,7 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 
 - MUST enforce rules programmatically; NEVER only warn.
 - MUST error strictly and type strictly, with every strict option on.
-- NEVER use `as`, except where the type system truly can't express it.
+- NEVER use `as`, except `as const`.
 - MUST require env vars and fail hard at startup if any are missing.
 
 ## Code style
@@ -33,7 +33,7 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 - MUST make booleans optional, named so that leaving one out is the common case; absent means undefined, never false.
 - PREFER meaningful values over booleans, e.g. a date instead of `true`.
 - PREFER defaults; specify only what makes this case different.
-- MUST alpha-sort keys.
+- MUST alpha-sort keys everywhere: objects, types, JSX props, JSON and config files, and imports, enforced by lint.
 - NEVER use classes.
 - NEVER mutate.
 - NEVER use `else`, `else if`, `enum`, `let` or `push`.
