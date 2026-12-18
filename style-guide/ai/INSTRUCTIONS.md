@@ -5,6 +5,7 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 ## Stack
 
 - PREFER TypeScript and Node for everything.
+- MUST install and switch Node versions with nvm, pinned in a committed `.nvmrc`.
 - PREFER Astro for mostly static sites and Next.js for dynamic ones; pick based on how dynamic the page is.
 - MUST set `devIndicators: false` in every Next.js config.
 - MUST use React Native for apps.
@@ -42,6 +43,7 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 ## UI
 
 - MUST follow https://github.com/vercel-labs/ui
+- MUST make every web page and app screen responsive, so it works at every viewport size from phone to desktop.
 - MUST support light and dark mode from the system setting via CSS, with no toggle.
 - MUST run all UI at 60 fps or better.
 - PREFER Geist as the font, in a range of weights, with a fixed-width face where needed.
