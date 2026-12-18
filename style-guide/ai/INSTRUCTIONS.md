@@ -6,6 +6,7 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 
 - PREFER TypeScript and Node for everything.
 - PREFER Astro for mostly static sites and Next.js for dynamic ones; pick based on how dynamic the page is.
+- MUST set `devIndicators: false` in every Next.js config.
 - MUST use React Native for apps.
 - PREFER SQLite for something quick; otherwise use Supabase.
 - PREFER well-maintained OSS where it helps, but only after confirming it's authoritative and secure.
