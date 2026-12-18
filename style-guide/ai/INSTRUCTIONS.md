@@ -39,24 +39,44 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 - NEVER mutate.
 - NEVER use `else`, `else if`, `enum`, `let` or `push`.
 - NEVER use `null`, except at a DB or API boundary that forces it; convert it to `undefined` right away.
+- MUST resolve optional values upstream, so callers never have to re-check them.
+
+## Data
+
+- MUST derive results from current logic each time instead of storing a verdict that can go stale, and keep that fast.
+- PREFER keeping a value in the database instead of a map in code once it has more than one use; a simple one-off can stay in code.
+- When a result is shown as passed or verified, MUST link it to the data that proves it; with no data it's unverified, never a pass.
 
 ## UI
 
 - MUST follow https://github.com/vercel-labs/ui
 - MUST make every web page and app screen responsive, so it works at every viewport size from phone to desktop.
 - MUST support light and dark mode from the system setting via CSS, with no toggle.
+- MUST be fully accessible.
+- MUST score 100 in every Lighthouse category. Check it after meaningful changes as a calibration point, not on every commit and not in CI.
 - MUST run all UI at 60 fps or better.
+- MUST show hover and focus states instantly; only the change back may fade.
 - PREFER Geist as the font, in a range of weights, with a fixed-width face where needed.
+- NEVER use text smaller than about 16px for anything meant to be read.
 - MUST write all text in sentence case.
+- NEVER end short UI labels with a period.
 
 ## Workflow
 
 - At the start of a new task, MUST ask clarifying questions one at a time until the goal is clear; after that, decide and don't ask.
+- NEVER use tokens to do work. Tokens only build scripts, and only scripts do work. This is about what the product does, not about building it: if code can drive it, script it, and use the model only where it's actually required.
+- MUST fix the root cause, never patch the symptom.
+- NEVER say something is done without evidence that it's tested, committed and working.
+- MUST have a fresh reviewer pass the work before calling it done; never grade your own work.
+- MUST give a cost estimate and get the user's OK before anything likely to cost more than $5. Subagents follow this too.
+- When an idea seems like it won't work but is cheap to test, MUST test it before dismissing it.
 - MUST use git and commit often locally; push when a change is meaningful and a remote repo has been given.
 - MUST run local servers on unique ports, never the defaults.
 - MUST share full URLs. Open a new site only once, in the default browser.
 - PREFER spending tokens efficiently; fan out to parallel agents when it helps.
+- PREFER numbered lists over bullets.
 - MUST update CLAUDE.md and any other instruction files so they match this document.
+- NEVER create AGENTS.md; keep agent rules in CLAUDE.md.
 
 ## Install
 
