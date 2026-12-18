@@ -17,6 +17,8 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 - MUST use Vitest for unit tests, with 100% coverage, and report the coverage.
 - PREFER Playwright for e2e tests, only for critical user journeys; they MUST count toward coverage.
 - MUST run the same test suite with the same command in every environment, with no environment-specific skips.
+- MUST cover text in unit tests, not just code: terms of service, privacy policy and other copy, e.g. names, dates, contact details and claims that must agree everywhere.
+- MUST use those text tests to find inconsistencies and improvements, but ask before changing any text, and tell the user the change is recommended.
 
 ## Strictness
 
