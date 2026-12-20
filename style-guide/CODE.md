@@ -77,7 +77,7 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 - MUST share full URLs. Open a new site only once, in the default browser.
 - PREFER spending tokens efficiently; fan out to parallel agents when it helps.
 - PREFER numbered lists over bullets.
-- MUST update any other instruction files so they match this document.
+- MUST sweep the repo after each update of this file and fix anything that conflicts with it.
 - MUST self-update: keep this file as CODE.md at the repo root, with a `Last checked: YYYY-MM-DD` line. At the start of a session, if that date is missing or more than 7 days old (PREFER checking daily), replace CODE.md with https://raw.githubusercontent.com/kirkstrobeck/stash/main/style-guide/CODE.md, then set the date. If the fetch fails, say so and leave the date alone.
 - NEVER create AGENTS.md.
 
