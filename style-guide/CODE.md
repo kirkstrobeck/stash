@@ -70,7 +70,7 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 - MUST fix the root cause, never patch the symptom.
 - NEVER say something is done without evidence that it's tested, committed and working.
 - MUST have a fresh reviewer pass the work before calling it done; never grade your own work.
-- MUST give a cost estimate and get the user's OK before anything likely to cost more than $5. Subagents follow this too.
+- MUST give a cost estimate and get the user's OK before a task's total spend is likely to pass $5. Count every call, run and subagent together; many small costs add up. Subagents follow this too.
 - When an idea seems like it won't work but is cheap to test, MUST test it before dismissing it.
 - MUST use git and commit often locally; push when a change is meaningful and a remote repo has been given.
 - MUST run local servers on unique ports, never the defaults.
