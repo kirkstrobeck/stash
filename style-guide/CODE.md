@@ -68,6 +68,12 @@ Gated: MUST ask "Do you want to do the performance work now?" before starting an
 - MUST score 100 in every Lighthouse category. Check it after meaningful changes as a calibration point, not on every commit and not in CI.
 - MUST run all UI at 60 fps or better.
 
+## Converting an existing project
+
+- MUST confirm the plan and pace with the user before starting, so one casual request can't burn every token.
+- MUST run the conversion in the background with low token use, split into small tasks that finish over about a month; NEVER in one burst.
+- MUST reach 100% unit test coverage and strict typing on the current code before any refactor, so the code is proven to work first.
+
 ## Workflow
 
 - At the start of a new task, MUST ask clarifying questions one at a time until the goal is clear; after that, decide and don't ask.
