@@ -23,6 +23,7 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 ## Strictness
 
 - MUST enforce rules programmatically; NEVER only warn.
+- MUST fail CI on any lint error, type error or coverage under the floor. Every rule here that code can check is enforced there, never left to habit.
 - MUST error strictly and type strictly, with every strict option on.
 - NEVER use `as`, except `as const`.
 - MUST require env vars and fail hard at startup if any are missing.
