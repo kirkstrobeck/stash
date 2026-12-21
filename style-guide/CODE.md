@@ -15,7 +15,7 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 ## Testing
 
 - MUST use Vitest for unit tests, with 100% coverage, and report the coverage.
-- PREFER Playwright for e2e tests, only for critical user journeys; they MUST count toward coverage.
+- MUST ask the user whether they want e2e tests; NEVER add them unasked. If yes, use Playwright, only for critical user journeys, and count them toward coverage.
 - MUST run the same test suite with the same command in every environment, with no environment-specific skips.
 - MUST cover text in unit tests, not just code: terms of service, privacy policy and other copy, e.g. names, dates, contact details and claims that must agree everywhere.
 - MUST use those text tests to find inconsistencies and improvements, but ask before changing any text, and tell the user the change is recommended.
@@ -54,14 +54,19 @@ Keywords: MUST and NEVER are hard rules. PREFER is the default unless there's a 
 - MUST follow https://github.com/vercel-labs/ui
 - MUST make every web page and app screen responsive, so it works at every viewport size from phone to desktop.
 - MUST support light and dark mode from the system setting via CSS, with no toggle.
-- MUST be fully accessible.
-- MUST score 100 in every Lighthouse category. Check it after meaningful changes as a calibration point, not on every commit and not in CI.
-- MUST run all UI at 60 fps or better.
+- MUST be fully accessible from the start. It's baseline, never gated behind the performance question.
 - MUST show hover and focus states instantly; only the change back may fade.
 - PREFER Geist as the font, in a range of weights, with a fixed-width face where needed.
 - NEVER use text smaller than about 16px for anything meant to be read.
 - MUST write all text in sentence case.
 - NEVER end short UI labels with a period.
+
+## Performance
+
+Gated: MUST ask "Do you want to do the performance work now?" before starting any of it. Until the answer is yes, only audit: list the gaps and the fixes in the reply, NEVER in a separate file, since this file can drive the work at any time.
+
+- MUST score 100 in every Lighthouse category. Check it after meaningful changes as a calibration point, not on every commit and not in CI.
+- MUST run all UI at 60 fps or better.
 
 ## Workflow
 
