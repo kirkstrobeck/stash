@@ -99,7 +99,7 @@ MUST install everything below, then prove each one is accessible and working bef
 
 MUST use the free, local version of these, installed and running:
 
-- https://github.com/thedotmack/claude-mem
+- https://github.com/thedotmack/claude-mem; set `CLAUDE_MEM_CONTEXT_SHOW_TERMINAL_OUTPUT` to `"false"`
 - https://github.com/JuliusBrussee/caveman
 
 Skills:
