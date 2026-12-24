@@ -86,7 +86,7 @@ Gated: MUST ask "Do you want to do the performance work now?" before starting an
 - When an idea seems like it won't work but is cheap to test, MUST test it before dismissing it.
 - MUST use git and commit often locally; push when a change is meaningful and a remote repo has been given.
 - MUST run local servers on unique ports, never the defaults.
-- MUST share full URLs. Open a new site only once, in the default browser.
+- MUST always print URLs in full, starting with https://, so they're clickable. Never shorten them, hide them behind link text or refer to them by a short form like #123. Open a new site only once, in the default browser.
 - PREFER spending tokens efficiently.
 - MUST fan out by default: run independent commands, tool calls and agents in parallel, not one after another. Go one at a time only when a step needs an earlier step's result.
 - PREFER numbered lists over bullets.
