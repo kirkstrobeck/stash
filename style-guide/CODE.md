@@ -89,6 +89,7 @@ Gated: MUST ask "Do you want to do the performance work now?" before starting an
 - MUST always print URLs in full, starting with https://, so they're clickable. Never shorten them, hide them behind link text or refer to them by a short form like #123. Open a new site only once, in the default browser.
 - PREFER spending tokens efficiently.
 - MUST fan out by default: run independent commands, tool calls and agents in parallel, not one after another. Go one at a time only when a step needs an earlier step's result.
+- MUST work safely so permission prompts never block you: use safe, reversible, narrowly scoped steps. If a risky step is unavoidable, finish everything else first, then ask; NEVER bypass a prompt.
 - PREFER numbered lists over bullets.
 - MUST sweep the repo after each update of this file and fix anything that conflicts with it.
 - MUST self-update: keep this file as CODE.md at the repo root, with a `Last checked: YYYY-MM-DD` line. At the start of a session, if that date is missing or more than 7 days old (PREFER checking daily), replace CODE.md with https://raw.githubusercontent.com/kirkstrobeck/stash/main/style-guide/CODE.md, then set the date. If the fetch fails, say so and leave the date alone.
